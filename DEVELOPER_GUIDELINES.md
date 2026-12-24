@@ -72,16 +72,16 @@ A few best practices for organizing Terraform projects:
 * `variables.tf` - All variables for your project
 * `output.tf` - All outputs in this file
 * `tfvars.example` - An example terraform.tfvars file for easy cp for users (note: *.tfvars are typically 
-ignored by .gitignore
-* `.gitignore` - Critical to ensure that any sensitive information used in tfvars are not checked in to git
+ignored by .gitignore)
+* `.gitignore` - Critical to ensure that any sensitive information used in tfvars is not checked in to git
 
 
 ***Version Support / Documentation***
 
-Hashicorp release frequent patch and minor updates as needed, as well as new major releases of Terraform each year. Although Hashicorp provide solid documentation on how to upgrade between major releases of Terraform, Lacework must contend with the fact that Lacework customers do not all upgrade in a timely manor. For this reason Tech Alliances Team must continue to update documentation with supported versions of Terraform, as well as update CI pipelines to test changes across each supported version. 
+Hashicorp releases frequent patch and minor updates as needed, as well as new major releases of Terraform each year. Although Hashicorp provides solid documentation on how to upgrade between major releases of Terraform, Lacework must contend with the fact that Lacework customers do not all upgrade in a timely manner. For this reason the Tech Alliances Team must continue to update documentation with supported versions of Terraform, as well as update CI pipelines to test changes across each supported version. 
 
 ***Standard Versioning for Code Snippets***
-All customer facing code snippets should adhere to the standard of using pessimistic version constraint to minor releases. 
+All customer facing code snippets should adhere to the standard of using pessimistic version constraints to minor releases. 
 
 ```hcl
 module "aws_config" {
@@ -115,7 +115,7 @@ BODY
 FOOTER
 ```
 Each commit message consists of a header, body, and footer. The header is mandatory, the scope is optional, the type and subject are mandatory.
-When writing a commit message try and limit each line of the commit to a max of 100 hundred characters, so it can be read easily.
+When writing a commit message try and limit each line of the commit to a max of 100 characters, so it can be read easily.
 
 ### Type
 
@@ -145,8 +145,8 @@ chore(tests):
 ci(directive):
 
 ### Subject
-The subject should contain a short description of the change, and written in present-tense, for example, use “add” and not “added”,  or “change” and not “changed”. 
-I like to fill this sentence below to understand what should I put as my description of my change:
+The subject should contain a short description of the change, and be written in present tense, for example, use “add” and not “added”,  or “change” and not “changed”. 
+I like to fill this sentence below to understand what I should put as my description of my change:
 
 If applied, this commit will ________________________________________.
 

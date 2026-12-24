@@ -1,6 +1,6 @@
 # Integrate Existing CloudTrail w/ End-to-End Encryption
 
-In this example we let users pass an existing CloudTrail that is encrypted using a KMS key. We also set the SQS queue to use Server-side Encyption using a specified KMS key. The fields required for this example are:
+In this example we let users pass an existing CloudTrail that is encrypted using a KMS key. We also set the SQS queue to use Server-side Encryption using a specified KMS key. The fields required for this example are:
 
 ## Inputs
 
