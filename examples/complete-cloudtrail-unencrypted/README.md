@@ -2,13 +2,13 @@
 
 This example creates a new CloudTrail in an AWS account with all of the required resources, as well as creating an IAM Role with a cross-account policy to provide Lacework read-only access to monitor the trail.
 
-**This example purposefully disables encyption at rest, and is not recommended for production environments**
+**This example purposefully disables encryption at rest, and is not recommended for production environments**
 
 ## Inputs
 
 | Name                           | Description                                                                | Type   |
 | ------------------------------ | -------------------------------------------------------------------------- | ------ |
-| `bucket_encryption_enabled`    | Set this to `true` to use an existing CloudTrail.                          | `bool` |
+| `bucket_encryption_enabled`    | Set this to `true` to enable encryption on a created S3 bucket             | `bool` |
 | `sns_topic_encryption_enabled` | Set this to `false` to disable encryption on a sns topic. Defaults to true | `bool` |
 | `sqs_encryption_enabled`       | Set this to `true` to enable server-side encryption on SQS.                | `bool` |
 

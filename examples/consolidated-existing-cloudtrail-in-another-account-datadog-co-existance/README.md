@@ -7,7 +7,7 @@ This example handles a bit of a specific case.
 * The Bucket / KMS key exist on the security account
 
 2. You're setting up LW when either transitioning from Datadog cloudtrail integration, or you're using both LW and Datadog.
-* The coveat here is that DD's integration expects to attach a lambda hook to the CloudTrail bucket, only one such hook can be defined on the bucket, and the DD interation can be a bit aggressive about re-claiming this hook.
+* The caveat here is that DD's integration expects to attach a lambda hook to the CloudTrail bucket, only one such hook can be defined on the bucket, and the DD integration can be a bit aggressive about re-claiming this hook.
 * This necessitates that the LW integration is done via the SNS topic the LW module sets up instead.
 
 # Important bits of code
@@ -35,7 +35,7 @@ module "aws_cloudtrail" {
   # Use an existing CloudTrail
   use_existing_cloudtrail   = true
   
-  # this is arn to the existung bucket in the security account
+  # this is the arn to the existing bucket in the security account
   bucket_arn                = "arn:aws:s3:::org-ct-bucket"
 
   # this is the arn to the trail in the org management account  

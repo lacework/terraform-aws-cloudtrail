@@ -17,7 +17,7 @@ A clear and concise description of what you expected to happen.
 **Screenshots**
 If applicable, add screenshots to help explain your problem.
 
-**Please complete the following information):**
+**Please complete the following information:**
  - Terraform Version: [e.g. v1.0.0 ]
  - Module Version [e.g. v0.15.0] 
 
